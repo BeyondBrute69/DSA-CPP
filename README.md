@@ -1,84 +1,109 @@
-<div align="center">⚡ DSA-CPP
+<div align="center">
 
-THINK. SOLVE. OPTIMIZE.
+# ⚡ DSA-CPP
 
-My Data Structures & Algorithms journey with C++
+### THINK. SOLVE. OPTIMIZE.
+
+**My Data Structures & Algorithms journey with C++**
 
 Building problem-solving skills through consistency, logic and efficient code.
 
-<br/>"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-"LeetCode" (https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<br/>
 
-<br/>"Solutions" (#-problem-progress) · "Roadmap" (#-learning-roadmap) · "About" (#-about)
+[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/BeyondBrute69/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BeyondBrute69)
 
-</div>---
+<br/>
 
-📊 PROBLEM PROGRESS
+[PROBLEM PROGRESS](#-problem-progress) · [LEARNING ROADMAP](#-learning-roadmap) · [ABOUT](#-about)
 
-<!-- AUTO_STATS_START -->Metric| Count
-Total Problems Solved| 0
-Easy| 0
-Medium| 0
-Hard| 0
-
-Progress: Awaiting first synchronized solution.
-
-<!-- AUTO_STATS_END -->🧩 SOLVED PROBLEMS
-
-<!-- AUTO_TABLE_START -->No synchronized solutions yet. Your accepted LeetCode submissions will appear here automatically.
-
-<!-- AUTO_TABLE_END -->---
-
-🗺️ LEARNING ROADMAP
-
-#| Topic| Status
-01| Arrays & Strings| 🔄
-02| Searching & Sorting| 🔄
-03| Binary Search| 🔄
-04| Hashing| 🔄
-05| Two Pointers & Sliding Window| 🔄
-06| Linked Lists| 🔄
-07| Stacks & Queues| 🔄
-08| Recursion & Backtracking| 🔄
-09| Trees & BST| 🔄
-10| Heaps & Priority Queues| 🔄
-11| Graphs| 🔄
-12| Greedy Algorithms| 🔄
-13| Dynamic Programming| 🔄
-
-Roadmap status is maintained separately from automatically detected submission statistics.
-
-⚙️ MY APPROACH
-
-01  UNDERSTAND  →  Break down the problem
-02  ANALYZE     →  Identify patterns
-03  IMPLEMENT   →  Write clean C++ code
-04  OPTIMIZE    →  Improve efficiency
-05  REVISE      →  Learn from mistakes
-
-💻 TECH STACK
-
-"C++" (https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-"LeetCode" (https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)
-
-🎯 THE GOAL
-
-- Strengthen DSA fundamentals.
-- Develop efficient problem-solving skills.
-- Understand time and space complexity.
-- Build consistency through regular practice.
+</div>
 
 ---
 
-<div align="center">ONE PROBLEM AT A TIME.
+## 📊 PROBLEM PROGRESS
 
-Consistency over intensity.
+<div align="center">
 
-Maintained by "BeyondBrute69" (https://github.com/BeyondBrute69)
+### LeetCode Profile Statistics
 
-Learning in public · Improving every day.
+<a href="https://leetcode.com/u/BeyondBrute69/">
+<img src="https://leetcard.jacoblin.cool/BeyondBrute69?theme=dark&font=Baloo_2&ext=heatmap" width="100%" alt="LeetCode Statistics"/>
+</a>
+
+**Live profile:** [leetcode.com/u/BeyondBrute69](https://leetcode.com/u/BeyondBrute69/)
+
+</div>
+
+> Statistics are provided by LeetCard using my LeetCode username. They show solved problems and difficulty distribution, not every submission attempt.
+
+---
+
+## 💻 SOLUTION ARCHIVE
+
+A growing collection of my accepted LeetCode solutions, written in C++ and synced to GitHub using LeetHub.
+
+| Category | Details |
+|:---|:---|
+| Language | C++ |
+| Platform | LeetCode |
+| Sync Tool | LeetHub |
+| Repository | DSA-CPP |
+| Focus | DSA & Problem Solving |
+
+---
+
+## 🧠 LEARNING ROADMAP
+
+My current learning focus:
+
+- [x] Starting my C++ DSA journey
+- [ ] Arrays and Strings
+- [ ] Searching and Sorting
+- [ ] Two Pointers and Sliding Window
+- [ ] Linked Lists
+- [ ] Stacks and Queues
+- [ ] Recursion and Backtracking
+- [ ] Trees and Binary Search Trees
+- [ ] Heaps and Hashing
+- [ ] Graphs
+- [ ] Dynamic Programming
+- [ ] Advanced Problem Solving
+
+*This roadmap will evolve as I progress.*
+
+---
+
+## ⚙️ MY APPROACH
+
+Every problem is an opportunity to improve.
+
+1. Understand the problem and constraints.
+2. Develop a brute-force approach.
+3. Analyze time and space complexity.
+4. Optimize the solution.
+5. Implement and test using C++.
+
+---
+
+## 🎯 ABOUT
+
+I'm a Computer Science undergraduate building strong foundations in Data Structures and Algorithms.
+
+This repository documents my progress, solutions, mistakes and improvements throughout my problem-solving journey.
+
+**My goal:** Become a better problem solver, one question at a time.
+
+---
+
+<div align="center">
+
+### CONSISTENCY OVER INTENSITY.
+
+*Beyond Brute Force. Towards Optimal Solutions.*
+
+[![GitHub](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/BeyondBrute69/DSA-CPP)
+[![LeetCode](https://img.shields.io/badge/Visit_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/BeyondBrute69/)
 
 </div>
