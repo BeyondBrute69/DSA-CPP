@@ -1,77 +1,84 @@
-DSA-CPP
+<div align="center">⚡ DSA-CPP
 
-Data Structures & Algorithms | C++ | Problem Solving
+THINK. SOLVE. OPTIMIZE.
 
-A continuous record of my journey in Data Structures and Algorithms, using C++ to strengthen problem-solving skills, algorithmic thinking, and programming fundamentals.
+My Data Structures & Algorithms journey with C++
 
-«Building strong fundamentals, one problem at a time.»
+Building problem-solving skills through consistency, logic and efficient code.
+
+<br/>"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+"LeetCode" (https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+<br/>"Solutions" (#-problem-progress) · "Roadmap" (#-learning-roadmap) · "About" (#-about)
+
+</div>---
+
+📊 PROBLEM PROGRESS
+
+<!-- AUTO_STATS_START -->Metric| Count
+Total Problems Solved| 0
+Easy| 0
+Medium| 0
+Hard| 0
+
+Progress: Awaiting first synchronized solution.
+
+<!-- AUTO_STATS_END -->🧩 SOLVED PROBLEMS
+
+<!-- AUTO_TABLE_START -->No synchronized solutions yet. Your accepted LeetCode submissions will appear here automatically.
+
+<!-- AUTO_TABLE_END -->---
+
+🗺️ LEARNING ROADMAP
+
+#| Topic| Status
+01| Arrays & Strings| 🔄
+02| Searching & Sorting| 🔄
+03| Binary Search| 🔄
+04| Hashing| 🔄
+05| Two Pointers & Sliding Window| 🔄
+06| Linked Lists| 🔄
+07| Stacks & Queues| 🔄
+08| Recursion & Backtracking| 🔄
+09| Trees & BST| 🔄
+10| Heaps & Priority Queues| 🔄
+11| Graphs| 🔄
+12| Greedy Algorithms| 🔄
+13| Dynamic Programming| 🔄
+
+Roadmap status is maintained separately from automatically detected submission statistics.
+
+⚙️ MY APPROACH
+
+01  UNDERSTAND  →  Break down the problem
+02  ANALYZE     →  Identify patterns
+03  IMPLEMENT   →  Write clean C++ code
+04  OPTIMIZE    →  Improve efficiency
+05  REVISE      →  Learn from mistakes
+
+💻 TECH STACK
+
+"C++" (https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+"Git" (https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+"LeetCode" (https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)
+
+🎯 THE GOAL
+
+- Strengthen DSA fundamentals.
+- Develop efficient problem-solving skills.
+- Understand time and space complexity.
+- Build consistency through regular practice.
 
 ---
 
-About This Repository
+<div align="center">ONE PROBLEM AT A TIME.
 
-This repository contains my solutions to programming and algorithmic problems, primarily from LeetCode.
-
-My focus is on:
-
-- Developing logical and analytical thinking.
-- Understanding data structures and algorithms.
-- Writing clean and efficient C++ solutions.
-- Analysing time and space complexity.
-- Improving through consistent practice and revision.
-
-Tech Stack
-
-Technology| Purpose
-C++| Primary programming language
-LeetCode| Problem-solving practice
-Git & GitHub| Version control and documentation
-
-Repository Structure
-
-Solutions are organised by coding platform to keep problems structured and easy to navigate.
-
-DSA-CPP/
-└── LeetCode/
-    ├── Problem-Solutions/
-    └── README.md
-
-The actual directory structure may vary according to the LeetHub sync configuration.
-
-Problem-Solving Approach
-
-For each problem, I aim to:
-
-1. Understand the problem and its constraints.
-2. Develop a logical approach.
-3. Implement the solution in C++.
-4. Analyse time and space complexity.
-5. Explore possible optimisations.
-
-Learning Roadmap
-
-- [ ] Arrays and Strings
-- [ ] Searching and Sorting
-- [ ] Binary Search
-- [ ] Hashing
-- [ ] Two Pointers and Sliding Window
-- [ ] Linked Lists
-- [ ] Stacks and Queues
-- [ ] Recursion and Backtracking
-- [ ] Trees and Binary Search Trees
-- [ ] Heaps and Priority Queues
-- [ ] Graphs
-- [ ] Greedy Algorithms
-- [ ] Dynamic Programming
-
-This roadmap represents my learning plan, not a claim that every topic is already completed.
-
-Consistency Over Complexity
-
-The objective is not simply to increase the number of solved problems, but to understand the reasoning behind every solution and continuously improve its efficiency.
-
----
+Consistency over intensity.
 
 Maintained by "BeyondBrute69" (https://github.com/BeyondBrute69)
 
-Learning. Practising. Improving.
+Learning in public · Improving every day.
+
+</div>
