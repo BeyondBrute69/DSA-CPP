@@ -29,12 +29,10 @@ Accepted LeetCode solutions in C++, synced automatically with LeetHub. Each prob
 
 **Rudra Agrawal** · Open to software engineering internships.
 
-<!-- TODO: replace YOUR_EMAIL and YOUR_LINKEDIN. In the email badge text, write a hyphen as -- and an underscore as __ . -->
-
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-YOUR_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-rudraaga008@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rudraaga008@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rudra-agarwal-302625423/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/BeyondBrute69/)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/BeyondBrute69)
 
