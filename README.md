@@ -1,109 +1,159 @@
 <div align="center">
 
-# ⚡ DSA-CPP
-
-### THINK. SOLVE. OPTIMIZE.
-
-**My Data Structures & Algorithms journey with C++**
-
-Building problem-solving skills through consistency, logic and efficient code.
+<img src="./assets/banner.svg" width="100%" alt="DSA-CPP — Think. Solve. Optimize."/>
 
 <br/>
 
-[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/BeyondBrute69/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BeyondBrute69)
+[![LeetCode](https://img.shields.io/badge/LeetCode-BeyondBrute69-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/BeyondBrute69/)
+![C++](https://img.shields.io/badge/C++-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Last commit](https://img.shields.io/github/last-commit/BeyondBrute69/DSA-CPP?style=for-the-badge&color=7b61ff)
+![Repo size](https://img.shields.io/github/repo-size/BeyondBrute69/DSA-CPP?style=for-the-badge&color=00c6ff)
 
 <br/>
-
-[PROBLEM PROGRESS](#-problem-progress) · [LEARNING ROADMAP](#-learning-roadmap) · [ABOUT](#-about)
-
-</div>
-
----
-
-## 📊 PROBLEM PROGRESS
-
-<div align="center">
-
-### LeetCode Profile Statistics
 
 <a href="https://leetcode.com/u/BeyondBrute69/">
-<img src="https://leetcard.jacoblin.cool/BeyondBrute69?theme=dark&font=Baloo_2&ext=heatmap" width="100%" alt="LeetCode Statistics"/>
+  <img src="https://leetcard.jacoblin.cool/BeyondBrute69?theme=dark&font=Baloo_2&ext=heatmap" width="100%" alt="LeetCode stats"/>
 </a>
 
-**Live profile:** [leetcode.com/u/BeyondBrute69](https://leetcode.com/u/BeyondBrute69/)
+**[Snapshot](#-snapshot)** · **[Featured](#-featured-solutions)** · **[Deep dive](#-deep-dive)** · **[Pattern map](#-pattern-map)** · **[Mistakes](#-mistake-log)** · **[Contact](#-contact)**
 
 </div>
 
-> Statistics are provided by LeetCard using my LeetCode username. They show solved problems and difficulty distribution, not every submission attempt.
-
 ---
 
-## 💻 SOLUTION ARCHIVE
+## 📌 Snapshot
 
-A growing collection of my accepted LeetCode solutions, written in C++ and synced to GitHub using LeetHub.
+<!-- TODO: replace every __ with a real number. Delete any row you can't back up. -->
 
-| Category | Details |
+| | |
 |:---|:---|
-| Language | C++ |
-| Platform | LeetCode |
-| Sync Tool | LeetHub |
-| Repository | DSA-CPP |
-| Focus | DSA & Problem Solving |
+| 🧮 **Solved** | `__` total · `__` Easy · `__` Medium · `__` Hard |
+| 🏆 **Contest rating** | `__` (best rank `__`) |
+| 🔥 **Longest streak** | `__ days` |
+| 🎯 **Now studying** | Arrays & Strings |
 
 ---
 
-## 🧠 LEARNING ROADMAP
+## ⭐ Featured Solutions
 
-My current learning focus:
+The problems worth reading first.
 
-- [x] Starting my C++ DSA journey
-- [ ] Arrays and Strings
-- [ ] Searching and Sorting
-- [ ] Two Pointers and Sliding Window
-- [ ] Linked Lists
-- [ ] Stacks and Queues
-- [ ] Recursion and Backtracking
-- [ ] Trees and Binary Search Trees
-- [ ] Heaps and Hashing
-- [ ] Graphs
-- [ ] Dynamic Programming
-- [ ] Advanced Problem Solving
+<!-- TODO: link your 3–5 best Medium/Hard folders. -->
 
-*This roadmap will evolve as I progress.*
+| Problem | Pattern | Brute → Optimal | The insight |
+|:---|:---:|:---:|:---|
+| [Problem name](./PATH) | Sliding window | O(n²) → O(n) | _one line_ |
+| [Problem name](./PATH) | Binary search | O(n·m) → O(n log m) | _one line_ |
+| [Problem name](./PATH) | DP | O(2ⁿ) → O(n·k) | _one line_ |
 
 ---
 
-## ⚙️ MY APPROACH
+## 🔬 Deep Dive
 
-Every problem is an opportunity to improve.
+<!-- TODO: fill with ONE real problem. This section is the strongest signal on the page. -->
 
-1. Understand the problem and constraints.
-2. Develop a brute-force approach.
-3. Analyze time and space complexity.
-4. Optimize the solution.
-5. Implement and test using C++.
+> **Problem:** _name + link_
+
+| Step | Notes |
+|:---|:---|
+| 🐢 **Brute force** | _first idea and its complexity_ |
+| 🧱 **Bottleneck** | _what made it slow_ |
+| 💡 **Insight** | _the observation that fixed it_ |
+| ⚡ **Final cost** | _time and space, and why_ |
+| 🪲 **My mistake** | _the wrong turn or bug_ |
+
+---
+
+## 🗺 Pattern Map
+
+Which technique to reach for first.
+
+```mermaid
+flowchart TD
+    A([Read the problem]) --> B{Sorted or searchable?}
+    B -- yes --> C[Binary search]
+    B -- no --> D{Subarray or substring?}
+    D -- yes --> E[Sliding window or prefix sums]
+    D -- no --> F{Choices at every step?}
+    F -- list all outcomes --> G[Backtracking]
+    F -- best outcome with overlap --> H[Dynamic programming]
+    F -- no --> I{Graph or grid?}
+    I -- yes --> J[BFS or DFS]
+    I -- no --> K[Hash map, stack or heap]
+```
+
+<details>
+<summary><b>Quick reference table</b></summary>
+
+<br/>
+
+| Signal in the problem | Technique | Typical cost |
+|:---|:---|:---:|
+| Sorted array, find a target | Binary search | O(log n) |
+| Pair or triplet with a condition | Two pointers | O(n) |
+| Longest/shortest subarray with a rule | Sliding window | O(n) |
+| Fast lookup or counting | Hash map / set | O(n) |
+| Next greater / matching brackets | Monotonic stack | O(n) |
+| Shortest path, unweighted | BFS | O(V+E) |
+
+</details>
 
 ---
 
-## 🎯 ABOUT
+## 📚 Progress by Topic
 
-I'm a Computer Science undergraduate building strong foundations in Data Structures and Algorithms.
+<!-- TODO: update weekly. Each ▰ = 10% of your target for that topic. -->
 
-This repository documents my progress, solutions, mistakes and improvements throughout my problem-solving journey.
-
-**My goal:** Become a better problem solver, one question at a time.
+| Topic | Progress | Solved |
+|:---|:---|:---:|
+| Arrays & Strings | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Searching & Sorting | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Two Pointers & Sliding Window | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Linked Lists | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Stacks & Queues | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Recursion & Backtracking | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Trees & BSTs | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Heaps & Hashing | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Graphs | ▱▱▱▱▱▱▱▱▱▱ | 0 |
+| Dynamic Programming | ▱▱▱▱▱▱▱▱▱▱ | 0 |
 
 ---
+
+## 🪲 Mistake Log
+
+One line per mistake that cost me time.
+
+| Problem | What went wrong | Lesson |
+|:---|:---|:---|
+| _first entry_ | | |
+
+---
+
+## 🧾 Solution Format
+
+Every file opens with its own analysis:
+
+```cpp
+/*
+ * Problem : Two Sum (#1)
+ * Brute   : O(n^2) nested loops
+ * Optimal : O(n) hash map of value -> index
+ * Time    : O(n)   Space: O(n)
+ */
+```
+
+Folders are generated by [LeetHub](https://github.com/QasimWani/LeetHub) on every accepted submission.
+
+---
+
+## 📬 Contact
+
+CS undergraduate, looking for software engineering internships.
+
+<!-- TODO: add email and/or LinkedIn. A README with no contact path wastes the visit. -->
 
 <div align="center">
 
-### CONSISTENCY OVER INTENSITY.
-
-*Beyond Brute Force. Towards Optimal Solutions.*
-
-[![GitHub](https://img.shields.io/badge/Explore_Repository-181717?style=for-the-badge&logo=github)](https://github.com/BeyondBrute69/DSA-CPP)
-[![LeetCode](https://img.shields.io/badge/Visit_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/BeyondBrute69/)
+[![Repository](https://img.shields.io/badge/Explore_the_repo-181717?style=for-the-badge&logo=github)](https://github.com/BeyondBrute69/DSA-CPP)
 
 </div>
